@@ -1,0 +1,32 @@
+# Arquivos de credencial - NUNCA compartilhar!
+chave.json
+*.json
+
+# Arquivos de dados grandes (opcional)
+*.csv
+!README.md
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ambiente virtual
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db

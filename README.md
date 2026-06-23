@@ -16,18 +16,6 @@ graph TD
     D --> E[Dashboard: Looker Studio / Power BI]
 ```
 
----
-
-## 🎯 Perguntas de Negócio Respondidas
-
-Com a estrutura deste DW, a equipe de negócio pode facilmente consultar e responder a perguntas estratégicas:
-*   **Faturamento & Vendas:** Qual o faturamento total (GMV), receita líquida de produtos e arrecadação de frete por período?
-*   **Performance de Produtos:** Quais categorias e produtos possuem maior volume de vendas e maior ticket médio?
-*   **Distribuição Geográfica:** Onde estão concentrados os clientes (cidades/estados) e como o comportamento de compra varia geograficamente?
-*   **Análise Temporal:** Qual a sazonalidade das vendas por dia da semana, mês, trimestre ou ano?
-
----
-
 ## 🏗️ Modelagem Dimensional (Star Schema)
 
 Os dados brutos foram transformados seguindo o modelo **Star Schema (Esquema Estrela)** para otimizar a performance de consultas analíticas (OLAP). O modelo é composto por uma tabela Fato e três tabelas de Dimensão:
